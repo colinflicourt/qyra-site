@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Créer un quiz interactif avec Claude Code : un premier projet à finir en vacances — QYRIS</title>
+  <meta name="description" content="Famille, révisions ou clients : créez votre propre quiz interactif avec Claude Code, étape par étape, même si vous n'avez jamais écrit une ligne de code." />
+  <meta name="theme-color" content="#010101" />
+  <link rel="icon" type="image/png" href="../favicon.png" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+  <link rel="canonical" href="https://qyris.fr/articles/creer-quiz-interactif-claude-code.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://qyris.fr/articles/creer-quiz-interactif-claude-code.html" />
+  <meta property="og:title" content="Créer un quiz interactif avec Claude Code : un premier projet à finir en vacances — QYRIS" />
+  <meta property="og:description" content="Famille, révisions ou clients : créez votre propre quiz interactif avec Claude Code, étape par étape, même si vous n'avez jamais écrit une ligne de code." />
+  <meta property="og:image" content="https://qyris.fr/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Créer un quiz interactif avec Claude Code : un premier projet à finir en vacances — QYRIS" />
+  <meta name="twitter:description" content="Famille, révisions ou clients : créez votre propre quiz interactif avec Claude Code, étape par étape, même si vous n'avez jamais écrit une ligne de code." />
+  <meta name="twitter:image" content="https://qyris.fr/assets/og-image.png" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <a href="../index.html" class="site-logo"><img class="site-logo__lockup" src="../assets/logo-lockup.png" alt="QYRIS" /></a>
+
+  <nav class="navbar">
+    <a href="../index.html" class="navbar__link"><span class="full">Accueil</span><span class="short">Accueil</span></a>
+    <a href="../formations.html" class="navbar__link"><span class="full">Formations</span><span class="short">Formations</span></a>
+    <a href="../blog.html" class="navbar__link is-active"><span class="full">Blog</span><span class="short">Blog</span></a>
+    <div class="navbar__indicator"></div>
+  </nav>
+
+  <header class="page-header">
+    <h1 class="page-header__title">Créer un quiz interactif avec Claude Code : un premier projet à finir en vacances</h1>
+    <p class="page-header__subtitle">Un petit projet, vos propres questions et un résultat à partager.</p>
+  </header>
+
+  <section>
+    <div class="container reveal" style="max-width:680px;">
+      <p class="card__meta" style="margin-top:0; margin-bottom:24px;">Publié le 23 décembre 2026</p>
+
+      <p style="color:var(--color-text-muted); margin-bottom:24px;">
+        Pour découvrir Claude Code, mieux vaut un petit projet terminé qu'une grande application abandonnée au bout de trois jours. Un quiz fait un très bon point de départ : tout le monde comprend comment ça marche, le résultat se voit tout de suite et vous pouvez vous en servir le soir même. Quiz de famille pour le réveillon, questions de révision avant les partiels, petit test pour vos clients : la méthode est la même. Voici comment le construire en cinq étapes, sans savoir coder.
+      </p>
+
+      <h2 style="margin:32px 0 12px; font-size:1.3rem;">1. Décider à quoi sert le quiz</h2>
+      <p style="color:var(--color-text-muted);">Avant d'ouvrir Claude Code, répondez à trois questions sur une feuille. Qui va jouer ? Sur quel écran, téléphone ou ordinateur ? Que doit-il se passer à la fin ? Un quiz de famille a besoin d'un score et d'un peu de suspense. Un quiz de révision doit surtout expliquer pourquoi une réponse est fausse. Un quiz destiné à des clients peut se terminer par un conseil adapté à leurs réponses. Limitez-vous à une dizaine de questions et à un seul format, par exemple quatre réponses possibles dont une seule correcte. Le chronomètre, les niveaux et les animations pourront venir plus tard.</p>
+
+      <h2 style="margin:32px 0 12px; font-size:1.3rem;">2. Préparer les questions avant le code</h2>
+      <p style="color:var(--color-text-muted);">Le contenu fait l'intérêt du quiz, alors commencez par lui. Écrivez vos questions dans un simple fichier texte, avec les réponses possibles, la bonne réponse et une courte explication. Pour un quiz de famille, vos anecdotes vaudront toujours mieux que des questions de culture générale. Pour réviser, partez de votre cours et demandez à l'IA de proposer des questions à partir de ce texte. Relisez ensuite chaque réponse : une IA peut se tromper avec beaucoup d'assurance, et apprendre une erreur est pire que ne rien apprendre. Vérifiez aussi que les mauvaises réponses restent crédibles, sinon le jeu devient trop facile.</p>
+
+      <h2 style="margin:32px 0 12px; font-size:1.3rem;">3. Demander une première version simple</h2>
+      <p style="color:var(--color-text-muted);">Créez un dossier vide, placez-y votre fichier de questions, puis ouvrez Claude Code dans ce dossier. Donnez une consigne complète : « Crée un quiz dans un seul fichier HTML, sans rien installer. Utilise les questions du fichier questions.txt. Affiche une question à la fois, indique si la réponse est bonne avec l'explication, puis montre le score à la fin avec un bouton pour recommencer. Le quiz doit être facile à utiliser sur téléphone. » Le fichier unique a un gros avantage : un double-clic suffit pour l'ouvrir dans votre navigateur. Demandez aussi que les questions soient regroupées au même endroit dans le code, pour pouvoir les changer facilement.</p>
+
+      <h2 style="margin:32px 0 12px; font-size:1.3rem;">4. Tester, puis améliorer un point à la fois</h2>
+      <p style="color:var(--color-text-muted);">Jouez une partie entière, puis une deuxième en vous trompant exprès. Le score est-il juste ? Que se passe-t-il si vous cliquez deux fois sur la même réponse ? Le bouton pour recommencer remet-il bien le compteur à zéro ? Quand quelque chose cloche, décrivez ce que vous avez fait, ce que vous attendiez et ce que vous avez vu : « J'ai cliqué deux fois sur la bonne réponse et j'ai gagné deux points au lieu d'un. » C'est bien plus utile que « ça ne marche pas ». Passez ensuite aux améliorations, une par une : ordre des questions aléatoire, couleurs, message de fin selon le score. En testant après chaque changement, vous saurez toujours d'où vient un problème.</p>
+
+      <h2 style="margin:32px 0 12px; font-size:1.3rem;">5. Partager et comprendre ce que vous avez créé</h2>
+      <p style="color:var(--color-text-muted);">Pour une soirée en famille, le plus simple est d'ouvrir le quiz sur votre ordinateur, relié à la télévision si vous le pouvez. Pour que chacun joue sur son téléphone, il faudra mettre la page en ligne chez un hébergeur, et Claude Code peut vous guider. Dans ce cas, retirez les informations privées sur vos proches, car toute personne qui a le lien pourra les lire. Sachez aussi que dans un quiz de ce type, les bonnes réponses sont visibles dans le code de la page : c'est sans importance pour un jeu, mais cela ne convient pas à un examen noté. Avant de refermer le projet, demandez enfin : « Explique-moi simplement comment ce fichier fonctionne. » Vous y verrez comment s'organise une page web, et votre prochain projet vous paraîtra déjà plus accessible.</p>
+
+      <p style="margin-top:40px;"><a href="../blog.html" class="btn btn--primary"><span aria-hidden="true">←</span> Retour au blog</a></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <img src="../assets/logo-lockup.png" alt="QYRIS" class="footer__logo" />
+      <p class="brand-tagline">Intelligence. Amplified.</p>
+      <p style="margin-top:16px;">Formations Claude Code &amp; IA</p>
+      <div class="footer__links">
+        <a href="mailto:contact@qyris.fr">contact@qyris.fr</a>
+        <a href="tel:+33322443698">03 22 44 36 98</a>
+        <a href="../mentions-legales.html">Mentions légales</a>
+      </div>
+      <p class="footer__copy">© 2026 QYRIS — Colin Flicourt</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script type="module">
+    import { initParticlesBg } from "../js/particles-bg.js";
+    initParticlesBg(document.querySelector(".page-header"));
+  </script>
+</body>
+</html>
